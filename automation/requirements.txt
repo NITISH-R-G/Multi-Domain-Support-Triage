@@ -1,5 +1,5 @@
 openai>=3.66.0
-PyYAML>=6.0.4
+PyYAML>=6.0.5
 networkx>=3.7
 bandit>=1.7.0
 safety>=3.0.0
