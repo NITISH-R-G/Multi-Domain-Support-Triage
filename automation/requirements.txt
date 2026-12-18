@@ -1,4 +1,4 @@
-openai>=3.66.0
+openai>=3.69.1
 PyYAML>=6.0.5
 networkx>=3.7
 bandit>=1.7.0
