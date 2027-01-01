@@ -3,6 +3,6 @@ pandas==3.1.2
 numpy==2.6.0
 rank-bm25==0.2.2
 openai==3.76.1
-python-dotenv==1.2.4
+python-dotenv==1.2.5
 tqdm==4.70.2
 pytest==9.2.0
